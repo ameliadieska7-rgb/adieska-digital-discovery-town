@@ -7,6 +7,8 @@ import workshop from "@/assets/town/creative-workshop.webp.asset.json";
 import cutPaste from "@/assets/town/cut-paste-park.webp.asset.json";
 import puzzle from "@/assets/town/puzzle-playground.webp.asset.json";
 import toolsHub from "@/assets/town/digital-tools-hub.webp.asset.json";
+import affiliateMarket from "@/assets/town/affiliate-market.png.asset.json";
+import parentCorner from "@/assets/town/parent-corner.png.asset.json";
 import townMap from "@/assets/town/town-map.png.asset.json";
 
 export const townMapUrl = townMap.url;
@@ -33,9 +35,8 @@ export const districts: District[] = [
   { id: "cutpaste", no: "07", name: "Cut & Paste Park", intro: "Taman aktivitas menggunting dan menempel untuk melatih motorik halus.", categories: ["Cutting Activities", "Pasting Activities", "Paper Craft", "Shape Matching", "Printable Cut & Paste"], image: cutPaste.url, cta: "Explore Cut & Paste Park", link: "shop" },
   { id: "puzzle", no: "08", name: "Puzzle Playground", intro: "Permainan edukatif dan latihan logika untuk otak kecil yang cerdas.", categories: ["Maze", "Puzzle", "Matching Games", "Logic Games", "Brain Training", "Interactive Educational Games"], image: puzzle.url, cta: "Play & Explore", link: "/play" },
   { id: "tools", no: "09", name: "Digital Tools Hub", intro: "Rekomendasi tools dan platform digital pilihan untuk kreator, guru, dan orang tua.", categories: ["AI Tools", "Website Builder", "Design Tools", "Video Editing", "Photo Editing", "Productivity Tools", "Creator Tools", "Learning Apps"], image: toolsHub.url, cta: "Explore Digital Tools", link: "/tools" },
-  // Images for these two arrive in a later upload; the section shows a styled panel until then.
-  { id: "affiliate", no: "10", name: "Affiliate Market", intro: "Rekomendasi produk edukasi, mainan belajar, dan kebutuhan keluarga.", categories: ["Educational Products", "Learning Toys", "School Supplies", "Books", "Creative Supplies", "Parenting Products", "Digital Products", "Home & Lifestyle"], image: null, cta: "Explore Affiliate Market", link: "/affiliate" },
-  { id: "parents", no: "11", name: "Parent Corner", intro: "Informasi parenting, literasi keluarga, dan ebook edukasi.", categories: ["Parenting Blog", "Ebook Edukasi", "Family Learning"], image: null, cta: "Explore Parent Corner", link: "/parents" },
+  { id: "affiliate", no: "10", name: "Affiliate Market", intro: "Rekomendasi produk edukasi, mainan belajar, dan kebutuhan keluarga.", categories: ["Educational Products", "Learning Toys", "School Supplies", "Books", "Creative Supplies", "Parenting Products", "Digital Products", "Home & Lifestyle"], image: affiliateMarket.url, cta: "Explore Affiliate Market", link: "/affiliate" },
+  { id: "parents", no: "11", name: "Parent Corner", intro: "Informasi parenting, literasi keluarga, dan ebook edukasi.", categories: ["Parenting Blog", "Ebook Edukasi", "Family Learning"], image: parentCorner.url, cta: "Explore Parent Corner", link: "/parents" },
 ];
 
 export function formatPrice(price: number) {
