@@ -45,3 +45,10 @@ Common findings:
   handler.
 - Component defined inside a component: move it to module level.
 - File over 600 lines: move a component, hook or helper into its own file.
+
+## Project rules
+- District content and image pointers live in src/lib/districts.ts; uploaded town images are Lovable assets under src/assets/town/. Why: one place maps each district to its own image.
+- Public catalog reads go through query options in src/lib/queries.ts (browser Supabase client, RLS filters unpublished rows). Why: same data on SSR and client.
+- Admin CRUD is config-driven: src/components/admin/resources.ts defines fields and validation (buildRow); ResourceManager renders list/form. Add a field there, not a new form. Why: one form for all catalogs.
+- Images go to the private `media` bucket (workspace blocks public buckets) and are stored as 10-year signed URLs. Why: public buckets are disallowed.
+- The first account ever created becomes admin (trigger handle_first_admin); roles live in user_roles. Why: bootstrap without hardcoded credentials.
